@@ -122,6 +122,10 @@ Physical-AI_2026/
 │       └── README.md
 │
 ├── docs/
+│   ├── cocogen/
+│   │   ├── README.md
+│   │   ├── IROS.md
+│   │   └── CoRL.md
 │   ├── worklog/
 │   │   └── 2026-09/
 │   ├── SETUP.md
@@ -141,6 +145,7 @@ Physical-AI_2026/
 |---|---|
 | [VR Teleoperation](code/README.md) | Implementation, execution, and diagnostic experiments |
 | [Setup Guide](docs/SETUP.md) | Hardware and software environment setup |
+| [CoCoGen research plan](docs/cocogen/README.md) | Corrective data generation, recovery evaluation, and statistical selection |
 | [Research Worklog](docs/WORKLOG.md) | Research progress, milestones, and daily records |
 | [Robot Vendor Notes](docs/Robot_Vendor_Notes.md) | Robot operation, configuration, and safety notes |
 
